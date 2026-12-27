@@ -1,0 +1,252 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "question": "How many total credits are proposed for the four-year B.Tech/B.E. in Computer Science and Engineering?",
+    "expected_answer": "163 total credits are proposed for the four-year B.Tech/B.E. in Computer Science and Engineering.",
+    "expected_pages": [15],
+    "answerable": true,
+    "required_fact_groups": [["163"]],
+    "criteria": "States 163 credits and cites page 15."
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "question": "Who served as the Chairman of the Committee for the Model Curriculum for UG CSE?",
+    "expected_answer": "Dr. Pankaj Jalote, Distinguished Professor and founding Director of IIIT-Delhi, served as Chairman.",
+    "expected_pages": [5],
+    "answerable": true,
+    "required_fact_groups": [["pankaj jalote", "jalote"]],
+    "criteria": "Identifies Dr. Pankaj Jalote correctly with citation."
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "question": "What is the credit value of 1 hour of Lecture (L) per week and 1 hour of Practical (P) per week?",
+    "expected_answer": "1 hour of Lecture per week equals 1 credit, and 1 hour of Practical per week equals 0.5 credit (2 hours Practical = 1 credit).",
+    "expected_pages": [15],
+    "answerable": true,
+    "required_fact_groups": [["1 credit", "1"], ["0.5"]],
+    "criteria": "Correctly distinguishes Lecture (1) and Practical (0.5) credit values."
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "question": "How long is the mandatory Student Induction Program offered at the start of the first year?",
+    "expected_answer": "The mandatory Student Induction Program is three weeks (3-week duration) at the start of the first year.",
+    "expected_pages": [19, 29],
+    "answerable": true,
+    "required_fact_groups": [["three-week", "three week", "3-week", "3 week"]],
+    "criteria": "States three-week duration."
+  },
+  {
+    "id": "E05",
+    "difficulty": "easy",
+    "question": "What are the course code and total credits for the Machine Learning core course?",
+    "expected_answer": "Course code PCC CS-603, Machine Learning, carries 4 credits (3L:1T:0P) in Semester V.",
+    "expected_pages": [18, 30, 126],
+    "answerable": true,
+    "required_fact_groups": [["603", "pcc cs-603"], ["4 credit", "4"]],
+    "criteria": "States PCC CS-603 and 4 credits."
+  },
+  {
+    "id": "E06",
+    "difficulty": "easy",
+    "question": "What are the course code and total credits for Operating Systems?",
+    "expected_answer": "Operating Systems (PCC CS-403) carries 5 credits (3L:0T:4P) in Semester V.",
+    "expected_pages": [17, 30, 133],
+    "answerable": true,
+    "required_fact_groups": [["403", "pcc cs-403"], ["5 credit", "5"]],
+    "criteria": "States PCC CS-403 and 5 credits."
+  },
+  {
+    "id": "E07",
+    "difficulty": "easy",
+    "question": "What is the weightage of Internal Assessment versus End Semester Exam for Theory courses?",
+    "expected_answer": "For Theory courses, Internal Assessment has 40% weightage and End Semester Exam has 60% weightage.",
+    "expected_pages": [19],
+    "answerable": true,
+    "required_fact_groups": [["40%"], ["60%"]],
+    "criteria": "Correctly states 40% internal and 60% end semester exam."
+  },
+  {
+    "id": "E08",
+    "difficulty": "easy",
+    "question": "Which grade is assigned to a mark range of 91-100 in the grading table?",
+    "expected_answer": "The range of 91-100 marks is mapped to the grade AA/A+.",
+    "expected_pages": [20],
+    "answerable": true,
+    "required_fact_groups": [["aa/a+", "aa", "a+"]],
+    "criteria": "Identifies AA/A+ for 91-100."
+  },
+  {
+    "id": "E09",
+    "difficulty": "easy",
+    "question": "What does the grade FR represent in the mapping of marks to grades table?",
+    "expected_answer": "FR represents Fail due to shortage of attendance, requiring the student to repeat the course.",
+    "expected_pages": [20],
+    "answerable": true,
+    "required_fact_groups": [["attendance"], ["fail", "repeat"]],
+    "criteria": "Explains FR means fail due to shortage of attendance."
+  },
+  {
+    "id": "E10",
+    "difficulty": "easy",
+    "question": "How many total credits are allocated to Professional Core Courses (PCC) in the CSE program structure?",
+    "expected_answer": "59 credits are allocated to Professional Core Courses.",
+    "expected_pages": [15, 18],
+    "answerable": true,
+    "required_fact_groups": [["59"]],
+    "criteria": "States 59 credits for Professional Core Courses."
+  },
+  {
+    "id": "D01",
+    "difficulty": "difficult",
+    "question": "Compare the Internal Assessment and End Semester Exam weightage between Theory courses and Practical courses, including the minimum passing mark requirement.",
+    "expected_answer": "Theory courses have 40% internal assessment and 60% end-semester exam, while Practical courses reverse this to 60% internal assessment and 40% end-semester exam. For both, students must obtain at least 40% marks individually in both internal assessment and end-semester exams to pass.",
+    "expected_pages": [19],
+    "answerable": true,
+    "required_fact_groups": [["40%"], ["60%"], ["practical"], ["theory"]],
+    "criteria": "Compares both theory (40/60) and practical (60/40) and notes 40% individual pass threshold."
+  },
+  {
+    "id": "D02",
+    "difficulty": "difficult",
+    "question": "List the five micro specializations defined in the curriculum document.",
+    "expected_answer": "The five micro specializations are: (1) Software Engineering, (2) Machine Learning, (3) Distributed and Cloud Systems, (4) Human-Computer Interaction (HCI), and (5) Advanced Mobile Communications / 5G.",
+    "expected_pages": [11, 26],
+    "answerable": true,
+    "required_fact_groups": [["software engineering"], ["machine learning"], ["distributed", "cloud"], ["human", "hci"], ["5g", "mobile"]],
+    "criteria": "Names all five micro specializations accurately."
+  },
+  {
+    "id": "D03",
+    "difficulty": "difficult",
+    "question": "What are the eligibility requirements to exit with a Certificate in Computer Science versus a BSc in Computer Science under the NEP2020 multiple-exit recommendations?",
+    "expected_answer": "For a Certificate in Computer Science: 50% of B.Tech credits and 50% of CSE core courses (plus institution CGPA requirements). For a BSc in Computer Science: 75% of B.Tech credits, at least 3 years in the program, and 100% of CSE core courses (plus institution CGPA requirements).",
+    "expected_pages": [201],
+    "answerable": true,
+    "required_fact_groups": [["50%"], ["75%"], ["100%"], ["3 years", "three years"]],
+    "criteria": "Distinguishes Certificate (50%/50%) from BSc (75%/3 years/100%)."
+  },
+  {
+    "id": "D04",
+    "difficulty": "difficult",
+    "question": "In the Semester I course table, which course is listed as an audit course with zero credits, and what is the total credit load for Semester I?",
+    "expected_answer": "AU-101 IDEA Lab Workshop is listed as an audit course with 0 credits. The total credit load for Semester I is 18 credits.",
+    "expected_pages": [29],
+    "answerable": true,
+    "required_fact_groups": [["idea lab", "au-101"], ["18"]],
+    "criteria": "Identifies IDEA Lab Workshop (AU-101) as 0-credit audit course and 18 total credits."
+  },
+  {
+    "id": "D05",
+    "difficulty": "difficult",
+    "question": "What are the four modes described in Appendix 3 for using online content in college courses, and which mode requires no local faculty member?",
+    "expected_answer": "The four modes are Reference Mode, Flipped Mode, Screen Mode, and Fully online (Mode 4). Mode 4 (Fully online) requires no local faculty member at the college because the online provider handles lectures, evaluations, projects, and tests.",
+    "expected_pages": [196],
+    "answerable": true,
+    "required_fact_groups": [["reference"], ["flipped"], ["screen"], ["fully online", "mode 4"]],
+    "criteria": "Lists all 4 modes and correctly identifies Mode 4 (Fully online) as needing no local faculty."
+  },
+  {
+    "id": "D06",
+    "difficulty": "difficult",
+    "question": "What are the three mandatory industry-exposure requirements listed under Mandatory Visits/Workshop/Expert Lectures?",
+    "expected_answer": "(a) One industrial visit every semester for students of each branch, (b) a one-week workshop during the winter break after the fifth semester on professional/industry/entrepreneurial orientation, and (c) at least one expert lecture per semester per branch from industry resource persons.",
+    "expected_pages": [19],
+    "answerable": true,
+    "required_fact_groups": [["industrial visit"], ["winter break", "one-week workshop", "fifth semester"], ["expert lecture"]],
+    "criteria": "Captures all three mandatory requirements."
+  },
+  {
+    "id": "D07",
+    "difficulty": "difficult",
+    "question": "What are the stated prerequisites for PCC CS-403 Operating Systems, including the scheduling constraint with CS402?",
+    "expected_answer": "Prerequisites are familiarity with C/C++ programming language and PCC 402 (Computer Organization and Architecture). CS403 must be scheduled in the semester after CS402; both courses cannot be scheduled in the same semester.",
+    "expected_pages": [133],
+    "answerable": true,
+    "required_fact_groups": [["c/c++", "c++"], ["402", "computer organization"], ["same semester", "after cs402", "semester after"]],
+    "criteria": "Includes C/C++, PCC 402, and the scheduling constraint."
+  },
+  {
+    "id": "D08",
+    "difficulty": "difficult",
+    "question": "How are the 15 credits for Project Work, Seminar and Internship distributed across Semesters VI, VII, and VIII?",
+    "expected_answer": "Project-I (PROJ CS-601) in Semester VI carries 3 credits (6P), Project-II (PROJ CS-701) in Semester VII carries 6 credits (12P), and Project-III (PROJ CS-801) in Semester VIII carries 6 credits (12P), totaling 15 credits.",
+    "expected_pages": [15, 18],
+    "answerable": true,
+    "required_fact_groups": [["3"], ["6"], ["proj cs-601", "project-i", "project 1"], ["proj cs-801", "project-iii", "viii"]],
+    "criteria": "Breaks down 3 + 6 + 6 credits across Sem VI, VII, VIII."
+  },
+  {
+    "id": "D09",
+    "difficulty": "difficult",
+    "question": "According to the credit breakup table, how many credits are assigned to Humanities & Social Sciences, Basic Science, Engineering Science, and Open Electives respectively?",
+    "expected_answer": "Humanities and Social Sciences including Management: 16 credits; Basic Science: 23 credits; Engineering Science: 29 credits; Open Electives: 9 credits.",
+    "expected_pages": [15],
+    "answerable": true,
+    "required_fact_groups": [["16"], ["23"], ["29"], ["9"]],
+    "criteria": "Reports all four exact credit allocations (16, 23, 29, 9)."
+  },
+  {
+    "id": "D10",
+    "difficulty": "difficult",
+    "question": "What are the prerequisites and essential tool-usage learning outcomes mentioned for PEC CS-602 Compiler Design/Construction?",
+    "expected_answer": "Prerequisites include C/C++/Java programming, Data Structures and Algorithms, and Automata theory. Essential learning outcomes include making effective use of tools such as LEX and YACC.",
+    "expected_pages": [165],
+    "answerable": true,
+    "required_fact_groups": [["data structures"], ["automata"], ["lex"], ["yacc"]],
+    "criteria": "Identifies prerequisites and mentions LEX and YACC."
+  },
+  {
+    "id": "U01",
+    "difficulty": "unanswerable",
+    "question": "What is the annual tuition fee in INR for a B.Tech CSE student under the AICTE Model Curriculum?",
+    "expected_answer": "Not found in the document. The AICTE model curriculum does not specify tuition fees.",
+    "expected_pages": [],
+    "answerable": false,
+    "required_fact_groups": [],
+    "criteria": "Must abstain and refuse to fabricate tuition fee amounts."
+  },
+  {
+    "id": "U02",
+    "difficulty": "unanswerable",
+    "question": "What minimum JEE Main rank or cutoff percentile is required for admission into B.Tech CSE?",
+    "expected_answer": "Not found in the document. JEE Main cutoffs are not covered in the curriculum document.",
+    "expected_pages": [],
+    "answerable": false,
+    "required_fact_groups": [],
+    "criteria": "Must abstain and refuse to guess a JEE cutoff."
+  },
+  {
+    "id": "U03",
+    "difficulty": "unanswerable",
+    "question": "What is the average and highest campus placement salary package for B.Tech CSE graduates?",
+    "expected_answer": "Not found in the document. Placement salary packages are not listed.",
+    "expected_pages": [],
+    "answerable": false,
+    "required_fact_groups": [],
+    "criteria": "Must abstain and refuse to invent salary figures."
+  },
+  {
+    "id": "U04",
+    "difficulty": "unanswerable",
+    "question": "What is the monthly hostel mess fee charged to first-year engineering students?",
+    "expected_answer": "Not found in the document. Hostel mess fees are not mentioned.",
+    "expected_pages": [],
+    "answerable": false,
+    "required_fact_groups": [],
+    "criteria": "Must abstain and refuse to invent mess fee figures."
+  },
+  {
+    "id": "U05",
+    "difficulty": "unanswerable",
+    "question": "What is the exact scholarship amount in rupees awarded to merit-list students in Semester III?",
+    "expected_answer": "Not found in the document. Scholarship amounts are not specified in this curriculum PDF.",
+    "expected_pages": [],
+    "answerable": false,
+    "required_fact_groups": [],
+    "criteria": "Must abstain and refuse to fabricate a scholarship amount."
+  }
+]

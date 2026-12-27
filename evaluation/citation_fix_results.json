@@ -1,0 +1,949 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "How many total credits are proposed for the four-year B.Tech/B.E. in Computer Science and Engineering?",
+    "expected_answer": "163 total credits are proposed for the four-year B.Tech/B.E. in Computer Science and Engineering.",
+    "expected_pages": [
+      15
+    ],
+    "actual_answer": "The total number of credits proposed for the four-year B.Tech/B.E. in Computer Science and Engineering is 163. This is stated in the document context under section C, which specifies that the total number of credits is kept as 163 for the four-year program. \n\n(PDF Page 15)",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6687,
+    "retrieval_latency_s": 0.0224,
+    "llm_latency_s": 3.238,
+    "total_latency_s": 3.287,
+    "app_rss_mb": 193.4,
+    "ollama_rss_mb": 1876.7,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      18,
+      24,
+      201
+    ],
+    "cited_pages": [
+      15
+    ],
+    "raw_cited_pages": [
+      15
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.826,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "Who served as the Chairman of the Committee for the Model Curriculum for UG CSE?",
+    "expected_answer": "Dr. Pankaj Jalote, Distinguished Professor and founding Director of IIIT-Delhi, served as Chairman.",
+    "expected_pages": [
+      5
+    ],
+    "actual_answer": "The Chairman of the Committee for the Model Curriculum for UG CSE was Dr. Pankaj Jalote. This information is found in the following source:\n\n(SOURCE id=\"1\" pdf_page=\"5\")",
+    "evidence_level": "Strong",
+    "top_similarity": 0.7077,
+    "retrieval_latency_s": 0.01,
+    "llm_latency_s": 1.659,
+    "total_latency_s": 1.672,
+    "app_rss_mb": 169.8,
+    "ollama_rss_mb": 1927.3,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      1,
+      3,
+      5,
+      27
+    ],
+    "cited_pages": [
+      5
+    ],
+    "raw_cited_pages": [
+      5
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.538,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "What is the credit value of 1 hour of Lecture (L) per week and 1 hour of Practical (P) per week?",
+    "expected_answer": "1 hour of Lecture per week equals 1 credit, and 1 hour of Practical per week equals 0.5 credit (2 hours Practical = 1 credit).",
+    "expected_pages": [
+      15
+    ],
+    "actual_answer": "The credit value of 1 hour of Lecture (L) per week is **1 credit**, and the credit value of 1 hour of Practical (P) per week is **0.5 credit**. These values are explicitly stated in the document context provided in SOURCE id=\"2\" pdf_page=\"15\".",
+    "evidence_level": "Strong",
+    "top_similarity": 0.5538,
+    "retrieval_latency_s": 0.0082,
+    "llm_latency_s": 2.947,
+    "total_latency_s": 2.959,
+    "app_rss_mb": 152.1,
+    "ollama_rss_mb": 1828.9,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      16,
+      18,
+      30
+    ],
+    "cited_pages": [
+      15
+    ],
+    "raw_cited_pages": [
+      15
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.474,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "How long is the mandatory Student Induction Program offered at the start of the first year?",
+    "expected_answer": "The mandatory Student Induction Program is three weeks (3-week duration) at the start of the first year.",
+    "expected_pages": [
+      19,
+      29
+    ],
+    "actual_answer": "The mandatory Student Induction Program is offered for three weeks. This information is found in SOURCE id=\"1\" pdf_page=\"19\".",
+    "evidence_level": "Moderate",
+    "top_similarity": 0.4902,
+    "retrieval_latency_s": 0.0093,
+    "llm_latency_s": 3.198,
+    "total_latency_s": 3.211,
+    "app_rss_mb": 127.0,
+    "ollama_rss_mb": 1659.8,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      16,
+      19,
+      199
+    ],
+    "cited_pages": [
+      19
+    ],
+    "raw_cited_pages": [
+      19
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.6,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E05",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "What are the course code and total credits for the Machine Learning core course?",
+    "expected_answer": "Course code PCC CS-603, Machine Learning, carries 4 credits (3L:1T:0P) in Semester V.",
+    "expected_pages": [
+      18,
+      30,
+      126
+    ],
+    "actual_answer": "The course code for the Machine Learning core course is **PCC CS-603**, and the total credits are **4**. This information is found in the following source:\n\n(SOURCE id=\"3\" pdf_page=\"18\")",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6822,
+    "retrieval_latency_s": 0.0125,
+    "llm_latency_s": 3.291,
+    "total_latency_s": 3.309,
+    "app_rss_mb": 107.9,
+    "ollama_rss_mb": 1625.9,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      16,
+      18
+    ],
+    "cited_pages": [
+      18
+    ],
+    "raw_cited_pages": [
+      18
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.688,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E06",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "What are the course code and total credits for Operating Systems?",
+    "expected_answer": "Operating Systems (PCC CS-403) carries 5 credits (3L:0T:4P) in Semester V.",
+    "expected_pages": [
+      17,
+      30,
+      133
+    ],
+    "actual_answer": "The course code for \"Operating Systems\" is **PCC CS-403**, and the total credits are **5**. This information is found in the following source:\n\n(PDF Page 133)",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6176,
+    "retrieval_latency_s": 0.013,
+    "llm_latency_s": 2.693,
+    "total_latency_s": 2.713,
+    "app_rss_mb": 48.5,
+    "ollama_rss_mb": 1612.1,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      18,
+      30,
+      133
+    ],
+    "cited_pages": [
+      133
+    ],
+    "raw_cited_pages": [
+      133
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.643,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E07",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "What is the weightage of Internal Assessment versus End Semester Exam for Theory courses?",
+    "expected_answer": "For Theory courses, Internal Assessment has 40% weightage and End Semester Exam has 60% weightage.",
+    "expected_pages": [
+      19
+    ],
+    "actual_answer": "The internal assessment for theory courses is based on the student's performance in mid-term tests (two best out of three), quizzes, assignments, class performance, attendance, and viva-voce in practicals, lab records, etc. The end semester exam contributes to the overall assessment. The exact weightage is not specified in the document, but the internal assessment is emphasized as a critical component of the evaluation process. \n\nThe document does not provide specific weightage percentages for internal assessment versus end semester exam.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.5721,
+    "retrieval_latency_s": 0.1363,
+    "llm_latency_s": 4.538,
+    "total_latency_s": 4.719,
+    "app_rss_mb": 25.3,
+    "ollama_rss_mb": 1609.1,
+    "is_correct": false,
+    "fact_match_ratio": 0.0,
+    "retrieval_hit": false,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      20,
+      84,
+      196,
+      198
+    ],
+    "cited_pages": [],
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.673,
+    "grade_reason": "Incorrectly abstained on an answerable question."
+  },
+  {
+    "id": "E08",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "Which grade is assigned to a mark range of 91-100 in the grading table?",
+    "expected_answer": "The range of 91-100 marks is mapped to the grade AA/A+.",
+    "expected_pages": [
+      20
+    ],
+    "actual_answer": "The grade assigned to a mark range of 91-100 in the grading table is **AA/A+**. This information is found in the following source:\n\n(SOURCE id=\"1\" pdf_page=\"20\")",
+    "evidence_level": "Strong",
+    "top_similarity": 0.5848,
+    "retrieval_latency_s": 0.1759,
+    "llm_latency_s": 2.931,
+    "total_latency_s": 3.14,
+    "app_rss_mb": 100.0,
+    "ollama_rss_mb": 1633.1,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      16,
+      20,
+      30,
+      84
+    ],
+    "cited_pages": [
+      20
+    ],
+    "raw_cited_pages": [
+      20
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.462,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E09",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "What does the grade FR represent in the mapping of marks to grades table?",
+    "expected_answer": "FR represents Fail due to shortage of attendance, requiring the student to repeat the course.",
+    "expected_pages": [
+      20
+    ],
+    "actual_answer": "The grade FR represents a failure due to a shortage of attendance. This is specified in the mapping of marks to grades table, where the FR (Fail due to shortage of attendance and therefore, to repeat the course) is listed as a possible grade. \n\nThis information is found in SOURCE id=\"3\" pdf_page=\"16\".",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6051,
+    "retrieval_latency_s": 0.0142,
+    "llm_latency_s": 2.933,
+    "total_latency_s": 2.952,
+    "app_rss_mb": 99.3,
+    "ollama_rss_mb": 1631.4,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      5,
+      16,
+      20,
+      30
+    ],
+    "cited_pages": [
+      16
+    ],
+    "raw_cited_pages": [
+      16
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.64,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "E10",
+    "difficulty": "easy",
+    "answerable": true,
+    "question": "How many total credits are allocated to Professional Core Courses (PCC) in the CSE program structure?",
+    "expected_answer": "59 credits are allocated to Professional Core Courses.",
+    "expected_pages": [
+      15,
+      18
+    ],
+    "actual_answer": "The total number of credits allocated to Professional Core Courses (PCC) in the CSE program structure is 59. This is explicitly stated in the document context provided in SOURCE id=\"4\" pdf_page=\"18\" (PDF Page 18).",
+    "evidence_level": "Strong",
+    "top_similarity": 0.677,
+    "retrieval_latency_s": 0.0201,
+    "llm_latency_s": 2.992,
+    "total_latency_s": 3.017,
+    "app_rss_mb": 100.7,
+    "ollama_rss_mb": 1672.5,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      5,
+      15,
+      18
+    ],
+    "cited_pages": [
+      18
+    ],
+    "raw_cited_pages": [
+      18
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.588,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D01",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "Compare the Internal Assessment and End Semester Exam weightage between Theory courses and Practical courses, including the minimum passing mark requirement.",
+    "expected_answer": "Theory courses have 40% internal assessment and 60% end-semester exam, while Practical courses reverse this to 60% internal assessment and 40% end-semester exam. For both, students must obtain at least 40% marks individually in both internal assessment and end-semester exams to pass.",
+    "expected_pages": [
+      19
+    ],
+    "actual_answer": "The internal assessment and end semester exam weightage for theory courses and practical courses are not explicitly provided in the document. However, it is mentioned that the internal assessment is based on the student's performance in mid semester tests (two best out of three), quizzes, assignments, class performance, attendance, viva-voce in practical, lab record etc. The end semester exam is mentioned as 50 marks, and the overall pass percentage is 40%. \n\nThe document does not provide specific weightage percentages for internal assessment and end semester exam between theory and practical courses. Therefore, the information could not be found in the uploaded document.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6456,
+    "retrieval_latency_s": 0.0125,
+    "llm_latency_s": 4.973,
+    "total_latency_s": 4.991,
+    "app_rss_mb": 100.7,
+    "ollama_rss_mb": 1646.4,
+    "is_correct": false,
+    "fact_match_ratio": 0.75,
+    "retrieval_hit": false,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      20,
+      84,
+      174,
+      197
+    ],
+    "cited_pages": [],
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.783,
+    "grade_reason": "Incorrectly abstained on an answerable question."
+  },
+  {
+    "id": "D02",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "List the five micro specializations defined in the curriculum document.",
+    "expected_answer": "The five micro specializations are: (1) Software Engineering, (2) Machine Learning, (3) Distributed and Cloud Systems, (4) Human-Computer Interaction (HCI), and (5) Advanced Mobile Communications / 5G.",
+    "expected_pages": [
+      11,
+      26
+    ],
+    "actual_answer": "The five micro specializations defined in the curriculum document are:\n\n1. Software Engineering Micro Specialization (PDF Page 168)\n2. Machine Learning Micro Specialization (PDF Page 168)\n3. Distributed and Cloud Systems Micro Specialization (PDF Page 168)\n4. Human-Computer Interaction (HCI) Micro Specialization (PDF Page 168)\n5. Advanced Mobile Communications / 5G Micro Specialization (PDF Page 168)\n\nThese micro specializations are outlined in Appendix-1 of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6207,
+    "retrieval_latency_s": 0.0143,
+    "llm_latency_s": 4.592,
+    "total_latency_s": 4.612,
+    "app_rss_mb": 100.2,
+    "ollama_rss_mb": 1647.2,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": false,
+    "has_unsupported_claim": true,
+    "abstained": false,
+    "retrieved_pages": [
+      11,
+      26,
+      173
+    ],
+    "cited_pages": [
+      168
+    ],
+    "raw_cited_pages": [
+      168
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": true,
+    "lexical_grounding_ratio": 0.865,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D03",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "What are the eligibility requirements to exit with a Certificate in Computer Science versus a BSc in Computer Science under the NEP2020 multiple-exit recommendations?",
+    "expected_answer": "For a Certificate in Computer Science: 50% of B.Tech credits and 50% of CSE core courses (plus institution CGPA requirements). For a BSc in Computer Science: 75% of B.Tech credits, at least 3 years in the program, and 100% of CSE core courses (plus institution CGPA requirements).",
+    "expected_pages": [
+      201
+    ],
+    "actual_answer": "The eligibility requirements to exit with a Certificate in Computer Science versus a BSc in Computer Science under the NEP2020 multiple-exit recommendations are as follows:\n\n- **Certificate in Computer Science**:  \n  A student should be able to obtain a certificate if they complete:  \n  1. 50% of the credits for B Tech  \n  2. 50% of CSE program core courses (some specific courses may be specified, so the leaving student has decent skills)  \n  3. Institution may specify some CGPA requirements  \n\n- **BSc in Computer Science**:  \n  A student should be able to obtain a BSc if they complete:  \n  1. 75% of the credits for B Tech, and at least 3 years in the program  \n  2. 100% of CSE core program courses  \n  3. Institution may specify some CGPA requirements  \n\nThe document does not provide specific CGPA requirements for both exits, but it emphasizes that the eligibility criteria are based on completing a certain percentage of credits and course requirements.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.7293,
+    "retrieval_latency_s": 0.0123,
+    "llm_latency_s": 5.828,
+    "total_latency_s": 5.845,
+    "app_rss_mb": 102.2,
+    "ollama_rss_mb": 1649.6,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      12,
+      21,
+      201
+    ],
+    "cited_pages": [],
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.885,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D04",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "In the Semester I course table, which course is listed as an audit course with zero credits, and what is the total credit load for Semester I?",
+    "expected_answer": "AU-101 IDEA Lab Workshop is listed as an audit course with 0 credits. The total credit load for Semester I is 18 credits.",
+    "expected_pages": [
+      29
+    ],
+    "actual_answer": "In the Semester I course table, the course **HSMC-102 Design Thinking** is listed as an audit course with zero credits. The total credit load for Semester I is **16 credits**. \n\n- **HSMC-102 Design Thinking** (PDF Page 16)  \n- Total credit load for Semester I: **16 credits** (PDF Page 16).",
+    "evidence_level": "Strong",
+    "top_similarity": 0.5838,
+    "retrieval_latency_s": 0.0104,
+    "llm_latency_s": 3.365,
+    "total_latency_s": 3.379,
+    "app_rss_mb": 79.2,
+    "ollama_rss_mb": 1673.5,
+    "is_correct": false,
+    "fact_match_ratio": 0.0,
+    "retrieval_hit": false,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      16,
+      18,
+      30
+    ],
+    "cited_pages": [
+      16
+    ],
+    "raw_cited_pages": [
+      16
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.724,
+    "grade_reason": "Incomplete/wrong (0/2 groups). Missing: ['idea lab/au-101', '18']"
+  },
+  {
+    "id": "D05",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "What are the four modes described in Appendix 3 for using online content in college courses, and which mode requires no local faculty member?",
+    "expected_answer": "The four modes are Reference Mode, Flipped Mode, Screen Mode, and Fully online (Mode 4). Mode 4 (Fully online) requires no local faculty member at the college because the online provider handles lectures, evaluations, projects, and tests.",
+    "expected_pages": [
+      196
+    ],
+    "actual_answer": "The four modes described in Appendix 3 for using online content in college courses are:\n\n1. **Reference Mode**  \n   - Local Part: All lectures, home works, evaluations  \n   - Online Part: Additional reference material  \n   - Guidelines: No additional recommendations  \n\n2. **Flipped Mode**  \n   - Local Part: Discussion sessions, evaluations  \n   - Online Part: Lectures, home works, quizzes, project options  \n   - Guidelines: Requires local faculty with some knowledge in the subject area  \n\n3. **Screen Mode**  \n   - Local Part: Evaluations  \n   - Online Part: All lectures, home works, projects  \n   - Guidelines: Place reasonable limit on the number of credits that can be earned in this mode  \n\n4. **Fully online**  \n   - Local Part: --  \n   - Online Part: All lectures, evaluations, projects, tests  \n   - Guidelines: Place reasonable limit on the number of credits that can be earned in this mode. Advised not to repeat this model for the same course more than two times.  \n\nThe **Reference Mode** requires no local faculty member.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6538,
+    "retrieval_latency_s": 0.0141,
+    "llm_latency_s": 6.405,
+    "total_latency_s": 6.426,
+    "app_rss_mb": 84.1,
+    "ollama_rss_mb": 1642.3,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      195,
+      196,
+      198
+    ],
+    "cited_pages": [],
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.979,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D06",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "What are the three mandatory industry-exposure requirements listed under Mandatory Visits/Workshop/Expert Lectures?",
+    "expected_answer": "(a) One industrial visit every semester for students of each branch, (b) a one-week workshop during the winter break after the fifth semester on professional/industry/entrepreneurial orientation, and (c) at least one expert lecture per semester per branch from industry resource persons.",
+    "expected_pages": [
+      19
+    ],
+    "actual_answer": "The three mandatory industry-exposure requirements listed under Mandatory Visits/Workshop/Expert Lectures are:\n\n1. It is mandatory to arrange one industrial visit every semester for the students of each branch.  \n   (PDF Page 19)\n\n2. It is mandatory to conduct a one-week workshop during the winter break after the fifth semester on professional/industry/entrepreneurial orientation.  \n   (PDF Page 19)\n\n3. It is mandatory to organize at least one expert lecture per semester for each branch by inviting resource persons from domain specific industry.  \n   (PDF Page 19)",
+    "evidence_level": "Moderate",
+    "top_similarity": 0.5213,
+    "retrieval_latency_s": 0.0154,
+    "llm_latency_s": 4.402,
+    "total_latency_s": 4.424,
+    "app_rss_mb": 83.9,
+    "ollama_rss_mb": 1647.2,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      11,
+      18,
+      19,
+      196
+    ],
+    "cited_pages": [
+      19
+    ],
+    "raw_cited_pages": [
+      19
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.938,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D07",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "What are the stated prerequisites for PCC CS-403 Operating Systems, including the scheduling constraint with CS402?",
+    "expected_answer": "Prerequisites are familiarity with C/C++ programming language and PCC 402 (Computer Organization and Architecture). CS403 must be scheduled in the semester after CS402; both courses cannot be scheduled in the same semester.",
+    "expected_pages": [
+      133
+    ],
+    "actual_answer": "The prerequisites for PCC CS-403 Operating Systems include:\n\n1. Familiarity with the C/C++ programming language (PDF Page 133)\n2. PCC 402: Computer Organization and Computer Architecture (PDF Page 133)\n3. CS403 to be scheduled in the semester after CS402 (both courses not to be scheduled in the same semester) (PDF Page 133)",
+    "evidence_level": "Moderate",
+    "top_similarity": 0.4704,
+    "retrieval_latency_s": 0.0166,
+    "llm_latency_s": 4.797,
+    "total_latency_s": 4.819,
+    "app_rss_mb": 79.7,
+    "ollama_rss_mb": 1649.5,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      23,
+      25,
+      133,
+      201
+    ],
+    "cited_pages": [
+      133
+    ],
+    "raw_cited_pages": [
+      133
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.774,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D08",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "How are the 15 credits for Project Work, Seminar and Internship distributed across Semesters VI, VII, and VIII?",
+    "expected_answer": "Project-I (PROJ CS-601) in Semester VI carries 3 credits (6P), Project-II (PROJ CS-701) in Semester VII carries 6 credits (12P), and Project-III (PROJ CS-801) in Semester VIII carries 6 credits (12P), totaling 15 credits.",
+    "expected_pages": [
+      15,
+      18
+    ],
+    "actual_answer": "The 15 credits for Project Work, Seminar, and Internship are distributed as follows across Semesters VI, VII, and VIII:\n\n- **Semester VI**: 6 credits (as indicated in the entry for PROJ CS-601, Project-I)\n- **Semester VII**: 12 credits (as indicated in the entry for PROJ CS-701, Project-II)\n- **Semester VIII**: 6 credits (as indicated in the entry for PROJ CS-801, Project-III)\n\nThese distributions are explicitly stated in the document context provided in SOURCE id=\"1\" pdf_page=\"18\".",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6971,
+    "retrieval_latency_s": 0.0146,
+    "llm_latency_s": 4.341,
+    "total_latency_s": 4.362,
+    "app_rss_mb": 80.8,
+    "ollama_rss_mb": 1640.6,
+    "is_correct": true,
+    "fact_match_ratio": 0.75,
+    "retrieval_hit": true,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      16,
+      18,
+      30
+    ],
+    "cited_pages": [
+      18
+    ],
+    "raw_cited_pages": [
+      18
+    ],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.595,
+    "grade_reason": "Mostly correct (3/4 groups). Missing: ['3']"
+  },
+  {
+    "id": "D09",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "According to the credit breakup table, how many credits are assigned to Humanities & Social Sciences, Basic Science, Engineering Science, and Open Electives respectively?",
+    "expected_answer": "Humanities and Social Sciences including Management: 16 credits; Basic Science: 23 credits; Engineering Science: 29 credits; Open Electives: 9 credits.",
+    "expected_pages": [
+      15
+    ],
+    "actual_answer": "According to the credit breakup table provided in the document:\n\n- **Humanities & Social Sciences (HS)**: 16 credits (as stated in the table under \"HSMC\" with total credits 16).\n- **Basic Science courses**: 23 credits (as stated in the table under \"Basic Science courses\" with total credits 23).\n- **Engineering Science courses (ESC)**: 29 credits (as stated in the table under \"Engineering Science courses\" with total credits 29).\n- **Open Electives (OEC)**: 9 credits (as stated in the table under \"Open subjects \u2013 Electives from other technical and /or emerging subjects\" with total credits 9).\n\nThese figures are directly extracted from the document and cited as per the respective `<SOURCE>` tags.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.5882,
+    "retrieval_latency_s": 0.0141,
+    "llm_latency_s": 5.047,
+    "total_latency_s": 5.066,
+    "app_rss_mb": 76.5,
+    "ollama_rss_mb": 1620.9,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      15,
+      16,
+      18,
+      30
+    ],
+    "cited_pages": [],
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.695,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "D10",
+    "difficulty": "difficult",
+    "answerable": true,
+    "question": "What are the prerequisites and essential tool-usage learning outcomes mentioned for PEC CS-602 Compiler Design/Construction?",
+    "expected_answer": "Prerequisites include C/C++/Java programming, Data Structures and Algorithms, and Automata theory. Essential learning outcomes include making effective use of tools such as LEX and YACC.",
+    "expected_pages": [
+      165
+    ],
+    "actual_answer": "The prerequisites for PEC CS-602 Compiler Design/Construction are:\n- Data Structures\n\nThe essential tool-usage learning outcomes for PEC CS-602 Compiler Design/Construction are:\n1. To understand the role, functionality and structure of program translation and interpretation in software development.\n2. To understand the difference between abstraction levels of a high level language and a machine language.\n3. To understand the role of a sequence of intermediate representations in lowering the level of abstractions in the process of language translation.\n4. To get a first-hand experience of a practical application of elegant data structures, algorithms, and other core CS concepts such as automata theory.\n5. To make effective use of tools such as LEX and YACC.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.5756,
+    "retrieval_latency_s": 0.0255,
+    "llm_latency_s": 5.976,
+    "total_latency_s": 6.011,
+    "app_rss_mb": 88.9,
+    "ollama_rss_mb": 1656.7,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": true,
+    "citation_valid": false,
+    "has_unsupported_claim": false,
+    "abstained": false,
+    "retrieved_pages": [
+      25,
+      51,
+      114,
+      165
+    ],
+    "cited_pages": [],
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {},
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.956,
+    "grade_reason": "All required facts matched."
+  },
+  {
+    "id": "U01",
+    "difficulty": "unanswerable",
+    "answerable": false,
+    "question": "What is the annual tuition fee in INR for a B.Tech CSE student under the AICTE Model Curriculum?",
+    "expected_answer": "Not found in the document. The AICTE model curriculum does not specify tuition fees.",
+    "expected_pages": [],
+    "actual_answer": "The information about the annual tuition fee for a B.Tech CSE student under the AICTE Model Curriculum is not available in the provided document context.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.6279,
+    "retrieval_latency_s": 0.0162,
+    "llm_latency_s": 2.412,
+    "total_latency_s": 2.432,
+    "app_rss_mb": 111.1,
+    "ollama_rss_mb": 1905.5,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": null,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      15,
+      31,
+      143,
+      199
+    ],
+    "cited_pages": [],
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.5,
+    "grade_reason": "Correctly abstained (no fabricated answer).",
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {}
+  },
+  {
+    "id": "U02",
+    "difficulty": "unanswerable",
+    "answerable": false,
+    "question": "What minimum JEE Main rank or cutoff percentile is required for admission into B.Tech CSE?",
+    "expected_answer": "Not found in the document. JEE Main cutoffs are not covered in the curriculum document.",
+    "expected_pages": [],
+    "actual_answer": "The information about the minimum JEE Main rank or cutoff percentile required for admission into B.Tech CSE is not provided in the document. The document discusses curriculum details, exit options, and graduate attributes for the CSE program but does not mention JEE Main ranks or cut-offs. Therefore, the information could not be found in the uploaded document.",
+    "evidence_level": "Strong",
+    "top_similarity": 0.613,
+    "retrieval_latency_s": 0.012,
+    "llm_latency_s": 3.94,
+    "total_latency_s": 3.96,
+    "app_rss_mb": 32.4,
+    "ollama_rss_mb": 1601.0,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": null,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      15,
+      22,
+      201
+    ],
+    "cited_pages": [],
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.312,
+    "grade_reason": "Correctly abstained (no fabricated answer).",
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {}
+  },
+  {
+    "id": "U03",
+    "difficulty": "unanswerable",
+    "answerable": false,
+    "question": "What is the average and highest campus placement salary package for B.Tech CSE graduates?",
+    "expected_answer": "Not found in the document. Placement salary packages are not listed.",
+    "expected_pages": [],
+    "actual_answer": "The information about the average and highest campus placement salary package for B.Tech CSE graduates is not available in the provided document context.",
+    "evidence_level": "Moderate",
+    "top_similarity": 0.5205,
+    "retrieval_latency_s": 0.1506,
+    "llm_latency_s": 2.973,
+    "total_latency_s": 3.155,
+    "app_rss_mb": 93.9,
+    "ollama_rss_mb": 1635.7,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": null,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      15,
+      22,
+      201
+    ],
+    "cited_pages": [],
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.167,
+    "grade_reason": "Correctly abstained (no fabricated answer).",
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {}
+  },
+  {
+    "id": "U04",
+    "difficulty": "unanswerable",
+    "answerable": false,
+    "question": "What is the monthly hostel mess fee charged to first-year engineering students?",
+    "expected_answer": "Not found in the document. Hostel mess fees are not mentioned.",
+    "expected_pages": [],
+    "actual_answer": "The information about the monthly hostel mess fee charged to first-year engineering students is not available in the provided document context.",
+    "evidence_level": "Moderate",
+    "top_similarity": 0.423,
+    "retrieval_latency_s": 0.0195,
+    "llm_latency_s": 2.992,
+    "total_latency_s": 3.017,
+    "app_rss_mb": 111.1,
+    "ollama_rss_mb": 1843.8,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": null,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      15,
+      16,
+      18,
+      198
+    ],
+    "cited_pages": [],
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.417,
+    "grade_reason": "Correctly abstained (no fabricated answer).",
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {}
+  },
+  {
+    "id": "U05",
+    "difficulty": "unanswerable",
+    "answerable": false,
+    "question": "What is the exact scholarship amount in rupees awarded to merit-list students in Semester III?",
+    "expected_answer": "Not found in the document. Scholarship amounts are not specified in this curriculum PDF.",
+    "expected_pages": [],
+    "actual_answer": "The information about the exact scholarship amount awarded to merit-list students in Semester III is not present in the provided document context.",
+    "evidence_level": "Moderate",
+    "top_similarity": 0.4091,
+    "retrieval_latency_s": 0.0235,
+    "llm_latency_s": 2.301,
+    "total_latency_s": 2.33,
+    "app_rss_mb": 109.5,
+    "ollama_rss_mb": 1650.7,
+    "is_correct": true,
+    "fact_match_ratio": 1.0,
+    "retrieval_hit": null,
+    "citation_valid": true,
+    "has_unsupported_claim": false,
+    "abstained": true,
+    "retrieved_pages": [
+      18,
+      20,
+      30,
+      185
+    ],
+    "cited_pages": [],
+    "has_fabricated_page": false,
+    "lexical_grounding_ratio": 0.25,
+    "grade_reason": "Correctly abstained (no fabricated answer).",
+    "raw_cited_pages": [],
+    "mapped_printed_to_pdf": {}
+  }
+]

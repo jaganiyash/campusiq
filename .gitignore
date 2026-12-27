@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+
+# Local Data & Vector Stores (regenerable)
+data/chroma_db/
+data/uploads/
+data/logs/
+data/document_registry.json
+*.db
+*.sqlite3
+
+# Models & Large Caches
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+ollama_models/
+.cache/
+huggingface_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
