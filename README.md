@@ -155,7 +155,7 @@ campusiq/
 ├── evaluation/              # 25-Q benchmark, runner, CSV/JSON results, charts, report
 ├── research/                # Reducate/Planto analysis + 25 Indian universities (CSV/XLSX/MD)
 ├── reports/                 # Technical report, failure analysis, audit, pitch & interview Q&As
-├── tests/                   # 12 automated pytest unit/integration tests
+├── tests/                   # 15 automated pytest unit/integration tests
 ├── assets/screenshots/      # Real app & benchmark visuals
 ├── run.sh                   # One-command macOS launcher
 └── requirements.txt
